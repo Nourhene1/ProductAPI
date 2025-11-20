@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F8DF6D20-FAE0-4C70-B123-376C13F3EECA}|ApiGateway\\ApiGateway.csproj|c:\\users\\user\\source\\repos\\productsapi\\apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F8DF6D20-FAE0-4C70-B123-376C13F3EECA}|ApiGateway\\ApiGateway.csproj|solutionrelative:apigateway\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\ordersapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\ordersapi\\consumer\\productcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\consumer\\productcreatedconsumer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Migrations\\20251119154235_addproduct1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrdersAPI\\Migrations\\20251119154235_addproduct1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Migrations\\20251119154212_addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:OrdersAPI\\Migrations\\20251119154212_addproduct.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679A194A-38AA-4E89-BD13-8D1EFEA65138}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\productsapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679A194A-38AA-4E89-BD13-8D1EFEA65138}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\ordersapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\ordersapi\\data\\ordersapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BBE04B42-8D20-437B-B220-5C99608F2138}|OrdersAPI\\OrdersAPI.csproj|solutionrelative:ordersapi\\data\\ordersapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679A194A-38AA-4E89-BD13-8D1EFEA65138}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\productsapi\\data\\productsapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679A194A-38AA-4E89-BD13-8D1EFEA65138}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\data\\productsapicontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7564569B-7BAE-403B-A65A-9879AFA6B7FB}|Shared\\Shared.csproj|c:\\users\\user\\source\\repos\\productsapi\\shared\\models\\productcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7564569B-7BAE-403B-A65A-9879AFA6B7FB}|Shared\\Shared.csproj|solutionrelative:shared\\models\\productcreated.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{679A194A-38AA-4E89-BD13-8D1EFEA65138}|ProductsAPI\\ProductsAPI.csproj|c:\\users\\user\\source\\repos\\productsapi\\productsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{679A194A-38AA-4E89-BD13-8D1EFEA65138}|ProductsAPI\\ProductsAPI.csproj|solutionrelative:productsapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Ocelot.json",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ApiGateway\\Ocelot.json",
+              "RelativeDocumentMoniker": "ApiGateway\\Ocelot.json",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ApiGateway\\Ocelot.json",
+              "RelativeToolTip": "ApiGateway\\Ocelot.json",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAcwCkAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-19T16:07:57.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductCreatedConsumer.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Consumer\\ProductCreatedConsumer.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Consumer\\ProductCreatedConsumer.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Consumer\\ProductCreatedConsumer.cs",
+              "RelativeToolTip": "OrdersAPI\\Consumer\\ProductCreatedConsumer.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:43:45.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "20251119154235_addproduct1.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Migrations\\20251119154235_addproduct1.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Migrations\\20251119154235_addproduct1.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Migrations\\20251119154235_addproduct1.cs",
+              "RelativeToolTip": "OrdersAPI\\Migrations\\20251119154235_addproduct1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:42:35.472Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20251119154212_addproduct.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Migrations\\20251119154212_addproduct.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Migrations\\20251119154212_addproduct.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Migrations\\20251119154212_addproduct.cs",
+              "RelativeToolTip": "OrdersAPI\\Migrations\\20251119154212_addproduct.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:42:12.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductsAPIContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "RelativeToolTip": "ProductsAPI\\Data\\ProductsAPIContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:39:17.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Program.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Program.cs",
+              "RelativeToolTip": "OrdersAPI\\Program.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAAABoAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:07:51.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrdersAPIContext.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "RelativeToolTip": "OrdersAPI\\Data\\OrdersAPIContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:23:31.341Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductCreated.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\Shared\\Models\\ProductCreated.cs",
+              "RelativeDocumentMoniker": "Shared\\Models\\ProductCreated.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\Shared\\Models\\ProductCreated.cs",
+              "RelativeToolTip": "Shared\\Models\\ProductCreated.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T15:37:50.093Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "OrdersAPI\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\OrdersAPI\\Models\\Product.cs",
+              "RelativeToolTip": "OrdersAPI\\Models\\Product.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:22:40.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ProductsAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ProductsAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "ProductsAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAkwFgAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:21:03.387Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ProductsAPI\\Program.cs",
+              "RelativeDocumentMoniker": "ProductsAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\USER\\source\\repos\\ProductsAPI\\ProductsAPI\\Program.cs",
+              "RelativeToolTip": "ProductsAPI\\Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T12:19:31.551Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
